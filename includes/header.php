@@ -11,7 +11,6 @@ if (session_status() === PHP_SESSION_NONE) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Catálogo de Árboles</title>
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <!-- Agregué el '>' que faltaba al final de esta línea -->
     <link rel="icon" type="image/png" href="img/Reforestación_ Naturaleza y Código.png">
 </head>
 <body>
