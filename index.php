@@ -16,6 +16,43 @@ if (!$resultado) {
 ?>
 
 <style>
+        body {
+    background-color: #f5f7f2;
+}
+
+body > nav.navbar {
+    background-color: #173f35 !important;
+}
+
+.banner-arboles {
+    min-height: 430px;
+    border-radius: 0 0 28px 28px;
+}
+
+.banner-arboles h1 {
+    max-width: 650px;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.05;
+}
+
+.card {
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(23, 63, 53, 0.15) !important;
+}
+
+.arbol-imagen {
+    height: 240px;
+    object-fit: cover;
+    transition: transform 250ms ease;
+}
+
+.card:hover .arbol-imagen {
+    transform: scale(1.04);
+}
 .banner-arboles {
     min-height: 380px;
     background: linear-gradient(90deg, rgba(0,55,31,.88), rgba(0,82,47,.48)), url('img/WhatsApp Image 2026-11-30 at 1.48.04 PM.jpeg') center/cover no-repeat;
