@@ -6,7 +6,7 @@
 // Datos del servidor MariaDB (tomados del archivo arboles.sql)
 $servidor = "localhost";
 $usuario = "root";
-$clave = "1234";                    // Contraseña vacía: valor habitual en XAMPP/WAMP
+$clave = "";                    // Contraseña vacía: valor habitual en XAMPP/WAMP
 $base_de_datos = "arboles"; // Nombre de la base de datos del volcado
 
 // Conectar: mysqli_connect devuelve la conexión y la guardamos en $conexion

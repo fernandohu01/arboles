@@ -9,7 +9,7 @@ if (session_status() === PHP_SESSION_NONE) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo de Árboles</title>
+    <title><?php echo htmlspecialchars($titulo_pagina ?? "Catálogo de Árboles", ENT_QUOTES, "UTF-8"); ?></title>
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="icon" type="image/png" href="img/Reforestación_ Naturaleza y Código.png">
 </head>
@@ -34,10 +34,13 @@ if (session_status() === PHP_SESSION_NONE) {
         <div class="collapse navbar-collapse" id="menuPrincipal">
             <ul class="navbar-nav me-auto">
                 <li class="nav-item">
-                    <a class="nav-link" href="index.php">Inicio</a>
+                    <a class="nav-link<?php echo basename($_SERVER["PHP_SELF"]) === "index.php" ? " active" : ""; ?>" href="index.php"<?php echo basename($_SERVER["PHP_SELF"]) === "index.php" ? " aria-current=\"page\"" : ""; ?>>Inicio</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="lombrices.php">Lombrices</a>
+                    <a class="nav-link<?php echo basename($_SERVER["PHP_SELF"]) === "lombrices.php" ? " active" : ""; ?>" href="lombrices.php"<?php echo basename($_SERVER["PHP_SELF"]) === "lombrices.php" ? " aria-current=\"page\"" : ""; ?>>Lombrices</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link<?php echo basename($_SERVER["PHP_SELF"]) === "acerca.php" ? " active" : ""; ?>" href="acerca.php"<?php echo basename($_SERVER["PHP_SELF"]) === "acerca.php" ? " aria-current=\"page\"" : ""; ?>>Acerca de</a>
                 </li>
             </ul>
 
